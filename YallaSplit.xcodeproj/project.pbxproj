@@ -1,0 +1,513 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C31EBB266EF38DD3176993A /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D999B39EF8793ED79D6904 /* Money.swift */; };
+		6DAEDEB1F6DBDDB7D1402F23 /* BillModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457A392BA4AC4E22529FD1BA /* BillModels.swift */; };
+		2DB7C4DEB7A8612AC32403F9 /* SampleDubaiBills.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AB990A17D828C5CFCD793A4 /* SampleDubaiBills.swift */; };
+		E6BDE4AE80AFB413F87FC5FA /* LargestRemainder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1260F6220F57F504F2E7B0F /* LargestRemainder.swift */; };
+		557AAC14DD2C08169BB6AE02 /* BillCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FF0B02FCEE08D12EB8008A7 /* BillCalculator.swift */; };
+		E3DE8DA599D4175598E85291 /* GeminiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B78172AC0B97FD345375B34 /* GeminiModels.swift */; };
+		6CA719F8B515055F672E0006 /* ReceiptNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48E6B2FEEC4A2A101B833CD /* ReceiptNormalizer.swift */; };
+		DC47533F4DE7F26471454C48 /* GeminiReceiptService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648EB5881B4A22D3F72FA56C /* GeminiReceiptService.swift */; };
+		E873CB609E102610FED489B9 /* BillSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F1DBB92A20DB1890E470D9 /* BillSessionStore.swift */; };
+		9B70CC7455CD21489D859310 /* SettlementFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE0C43FAE49DAB575130D84 /* SettlementFormatter.swift */; };
+		9D0A4593AD540FA377ACA28C /* YallaSplitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 517E814585571B5DC9F7CE7F /* YallaSplitApp.swift */; };
+		59FCF9205353F0734F68ED02 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 881A2B62ADC92A92C9F1EB6A /* KeychainHelper.swift */; };
+		6962F17ECE7A61A12ED17975 /* CameraImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DCDEC2F19B371DE4018642F /* CameraImagePicker.swift */; };
+		689F33EAD62C40C1A6DF4F69 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A1F239F83B0E95F9E778E /* AppViewModel.swift */; };
+		AACC6483C09D76036BB69B3D /* MainFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A6E44163AB4963FEFE9D7E /* MainFlowView.swift */; };
+		4E2C564A64E26B4F7CA615B4 /* DinersSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C772BFFEF7D99CE04583BB /* DinersSetupView.swift */; };
+		8363DB351730DFDF54D37D4B /* ScanAndVerifyBillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3968680ABECE404E6331CD6 /* ScanAndVerifyBillView.swift */; };
+		4906D09904D337E197465051 /* AssignItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58FDDB8D98DA33B4860A164 /* AssignItemsView.swift */; };
+		F95482B34F2C8E10953A8873 /* SummarySettlementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BA768F7F6B4ECDFB47910C0 /* SummarySettlementView.swift */; };
+		224B5F3FF4E3F99CAB632CB2 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE52537DFAE2C4CB882D6C73 /* SettingsSheetView.swift */; };
+		FBBEF6C9B9501390E510AA0D /* MoneyAndAllocatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E087978B88CF0DB9B8A1FC /* MoneyAndAllocatorTests.swift */; };
+		62F8452D442F954F3135B1B7 /* BillCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EB7996F9020E86C47282805 /* BillCalculatorTests.swift */; };
+		7EED53ADDD076A05154A9D0B /* GeminiParsingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 930E660AC101E6D2E80B4113 /* GeminiParsingTests.swift */; };
+		A29FFED3E36BF3816D74ED6A /* BillSessionWorkflowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26E31D13FD1FDDA11525C8B2 /* BillSessionWorkflowTests.swift */; };
+		8E9882546EF5ED3D154BCB0A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 945C558E2AA7BE79322021B5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A06F792D55F339F9921E99A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7FC7D26B60E54005DB5916F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0565FB83216F7F48BB0DDFAF;
+			remoteInfo = YallaSplit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D6D999B39EF8793ED79D6904 /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Money.swift"; path = "Sources/YallaSplitCore/Models/Money.swift"; sourceTree = SOURCE_ROOT; };
+		457A392BA4AC4E22529FD1BA /* BillModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BillModels.swift"; path = "Sources/YallaSplitCore/Models/BillModels.swift"; sourceTree = SOURCE_ROOT; };
+		9AB990A17D828C5CFCD793A4 /* SampleDubaiBills.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SampleDubaiBills.swift"; path = "Sources/YallaSplitCore/Models/SampleDubaiBills.swift"; sourceTree = SOURCE_ROOT; };
+		E1260F6220F57F504F2E7B0F /* LargestRemainder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LargestRemainder.swift"; path = "Sources/YallaSplitCore/Math/LargestRemainder.swift"; sourceTree = SOURCE_ROOT; };
+		6FF0B02FCEE08D12EB8008A7 /* BillCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BillCalculator.swift"; path = "Sources/YallaSplitCore/Math/BillCalculator.swift"; sourceTree = SOURCE_ROOT; };
+		7B78172AC0B97FD345375B34 /* GeminiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeminiModels.swift"; path = "Sources/YallaSplitCore/AI/GeminiModels.swift"; sourceTree = SOURCE_ROOT; };
+		D48E6B2FEEC4A2A101B833CD /* ReceiptNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ReceiptNormalizer.swift"; path = "Sources/YallaSplitCore/AI/ReceiptNormalizer.swift"; sourceTree = SOURCE_ROOT; };
+		648EB5881B4A22D3F72FA56C /* GeminiReceiptService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeminiReceiptService.swift"; path = "Sources/YallaSplitCore/AI/GeminiReceiptService.swift"; sourceTree = SOURCE_ROOT; };
+		37F1DBB92A20DB1890E470D9 /* BillSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BillSessionStore.swift"; path = "Sources/YallaSplitCore/Session/BillSessionStore.swift"; sourceTree = SOURCE_ROOT; };
+		4CE0C43FAE49DAB575130D84 /* SettlementFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettlementFormatter.swift"; path = "Sources/YallaSplitCore/Session/SettlementFormatter.swift"; sourceTree = SOURCE_ROOT; };
+		517E814585571B5DC9F7CE7F /* YallaSplitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "YallaSplitApp.swift"; path = "YallaSplitApp/YallaSplitApp.swift"; sourceTree = SOURCE_ROOT; };
+		881A2B62ADC92A92C9F1EB6A /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "KeychainHelper.swift"; path = "YallaSplitApp/Services/KeychainHelper.swift"; sourceTree = SOURCE_ROOT; };
+		5DCDEC2F19B371DE4018642F /* CameraImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CameraImagePicker.swift"; path = "YallaSplitApp/Services/CameraImagePicker.swift"; sourceTree = SOURCE_ROOT; };
+		0B0A1F239F83B0E95F9E778E /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppViewModel.swift"; path = "YallaSplitApp/Services/AppViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		03A6E44163AB4963FEFE9D7E /* MainFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainFlowView.swift"; path = "YallaSplitApp/Views/MainFlowView.swift"; sourceTree = SOURCE_ROOT; };
+		F4C772BFFEF7D99CE04583BB /* DinersSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DinersSetupView.swift"; path = "YallaSplitApp/Views/DinersSetupView.swift"; sourceTree = SOURCE_ROOT; };
+		C3968680ABECE404E6331CD6 /* ScanAndVerifyBillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ScanAndVerifyBillView.swift"; path = "YallaSplitApp/Views/ScanAndVerifyBillView.swift"; sourceTree = SOURCE_ROOT; };
+		E58FDDB8D98DA33B4860A164 /* AssignItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AssignItemsView.swift"; path = "YallaSplitApp/Views/AssignItemsView.swift"; sourceTree = SOURCE_ROOT; };
+		9BA768F7F6B4ECDFB47910C0 /* SummarySettlementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SummarySettlementView.swift"; path = "YallaSplitApp/Views/SummarySettlementView.swift"; sourceTree = SOURCE_ROOT; };
+		BE52537DFAE2C4CB882D6C73 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsSheetView.swift"; path = "YallaSplitApp/Views/SettingsSheetView.swift"; sourceTree = SOURCE_ROOT; };
+		67E087978B88CF0DB9B8A1FC /* MoneyAndAllocatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoneyAndAllocatorTests.swift"; path = "Tests/YallaSplitCoreTests/MoneyAndAllocatorTests.swift"; sourceTree = SOURCE_ROOT; };
+		2EB7996F9020E86C47282805 /* BillCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BillCalculatorTests.swift"; path = "Tests/YallaSplitCoreTests/BillCalculatorTests.swift"; sourceTree = SOURCE_ROOT; };
+		930E660AC101E6D2E80B4113 /* GeminiParsingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeminiParsingTests.swift"; path = "Tests/YallaSplitCoreTests/GeminiParsingTests.swift"; sourceTree = SOURCE_ROOT; };
+		26E31D13FD1FDDA11525C8B2 /* BillSessionWorkflowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BillSessionWorkflowTests.swift"; path = "Tests/YallaSplitCoreTests/BillSessionWorkflowTests.swift"; sourceTree = SOURCE_ROOT; };
+		945C558E2AA7BE79322021B5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = "YallaSplitApp/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		E9EF1733623ACB05C17BBFAC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = "YallaSplitApp/Info.plist"; sourceTree = SOURCE_ROOT; };
+		1761BB004B08AAB2B86FE7DF /* YallaSplit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YallaSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D921BDA58F39612FFC3BAE3 /* YallaSplitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YallaSplitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5615897E6E12A3E56993F46B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA861449143AB712DF50C654 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D4975E81ECF476AE0201A44 = {
+			isa = PBXGroup;
+			children = (
+				8E2BD0578A39B004D9740E5D /* YallaSplitCore */,
+				13BABC2C037D9D43C6F22C9A /* YallaSplitApp */,
+				D42B0FBD1D9929D674D043F9 /* YallaSplitTests */,
+				2864E36A26B2FF8368380A08 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2864E36A26B2FF8368380A08 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1761BB004B08AAB2B86FE7DF /* YallaSplit.app */,
+				6D921BDA58F39612FFC3BAE3 /* YallaSplitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8E2BD0578A39B004D9740E5D /* YallaSplitCore */ = {
+			isa = PBXGroup;
+			children = (
+				D9DC233EE67C475CEAD63E11 /* Models */,
+				275BECE4867BD654642F755E /* Math */,
+				5CDE1348DB9B7FBD61FABDD0 /* AI */,
+				48006F609DDD7FBFD57CAECF /* Session */,
+			);
+			name = YallaSplitCore;
+			sourceTree = "<group>";
+		};
+		D9DC233EE67C475CEAD63E11 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D6D999B39EF8793ED79D6904 /* Money.swift */,
+				457A392BA4AC4E22529FD1BA /* BillModels.swift */,
+				9AB990A17D828C5CFCD793A4 /* SampleDubaiBills.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		275BECE4867BD654642F755E /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				E1260F6220F57F504F2E7B0F /* LargestRemainder.swift */,
+				6FF0B02FCEE08D12EB8008A7 /* BillCalculator.swift */,
+			);
+			name = Math;
+			sourceTree = "<group>";
+		};
+		5CDE1348DB9B7FBD61FABDD0 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				7B78172AC0B97FD345375B34 /* GeminiModels.swift */,
+				D48E6B2FEEC4A2A101B833CD /* ReceiptNormalizer.swift */,
+				648EB5881B4A22D3F72FA56C /* GeminiReceiptService.swift */,
+			);
+			name = AI;
+			sourceTree = "<group>";
+		};
+		48006F609DDD7FBFD57CAECF /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				37F1DBB92A20DB1890E470D9 /* BillSessionStore.swift */,
+				4CE0C43FAE49DAB575130D84 /* SettlementFormatter.swift */,
+			);
+			name = Session;
+			sourceTree = "<group>";
+		};
+		13BABC2C037D9D43C6F22C9A /* YallaSplitApp */ = {
+			isa = PBXGroup;
+			children = (
+				517E814585571B5DC9F7CE7F /* YallaSplitApp.swift */,
+				0596BA53C3D9D840805AEBF8 /* Services */,
+				7E5DE2B4B7A7D67BA9A1D217 /* Views */,
+				945C558E2AA7BE79322021B5 /* Assets.xcassets */,
+				E9EF1733623ACB05C17BBFAC /* Info.plist */,
+			);
+			name = YallaSplitApp;
+			sourceTree = "<group>";
+		};
+		0596BA53C3D9D840805AEBF8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				881A2B62ADC92A92C9F1EB6A /* KeychainHelper.swift */,
+				5DCDEC2F19B371DE4018642F /* CameraImagePicker.swift */,
+				0B0A1F239F83B0E95F9E778E /* AppViewModel.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		7E5DE2B4B7A7D67BA9A1D217 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				03A6E44163AB4963FEFE9D7E /* MainFlowView.swift */,
+				F4C772BFFEF7D99CE04583BB /* DinersSetupView.swift */,
+				C3968680ABECE404E6331CD6 /* ScanAndVerifyBillView.swift */,
+				E58FDDB8D98DA33B4860A164 /* AssignItemsView.swift */,
+				9BA768F7F6B4ECDFB47910C0 /* SummarySettlementView.swift */,
+				BE52537DFAE2C4CB882D6C73 /* SettingsSheetView.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		D42B0FBD1D9929D674D043F9 /* YallaSplitTests */ = {
+			isa = PBXGroup;
+			children = (
+				67E087978B88CF0DB9B8A1FC /* MoneyAndAllocatorTests.swift */,
+				2EB7996F9020E86C47282805 /* BillCalculatorTests.swift */,
+				930E660AC101E6D2E80B4113 /* GeminiParsingTests.swift */,
+				26E31D13FD1FDDA11525C8B2 /* BillSessionWorkflowTests.swift */,
+			);
+			name = YallaSplitTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0565FB83216F7F48BB0DDFAF /* YallaSplit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F64DA1EA6E08DF96D2A7914 /* Build configuration list for PBXNativeTarget "YallaSplit" */;
+			buildPhases = (
+				4502F51FF11BA8AFB750F564 /* Sources */,
+				5615897E6E12A3E56993F46B /* Frameworks */,
+				4DD78F063FE1A612515F6FBE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YallaSplit;
+			productName = YallaSplit;
+			productReference = 1761BB004B08AAB2B86FE7DF /* YallaSplit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BE660566B65EB1BB66B34792 /* YallaSplitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF499385F6AC4AA484F93A6D /* Build configuration list for PBXNativeTarget "YallaSplitTests" */;
+			buildPhases = (
+				C3DB2CFB04328F169AD2E83C /* Sources */,
+				EA861449143AB712DF50C654 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2AE90DBA76C22F536896B860 /* PBXTargetDependency */,
+			);
+			name = YallaSplitTests;
+			productName = YallaSplitTests;
+			productReference = 6D921BDA58F39612FFC3BAE3 /* YallaSplitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A7FC7D26B60E54005DB5916F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0565FB83216F7F48BB0DDFAF = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					BE660566B65EB1BB66B34792 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 0565FB83216F7F48BB0DDFAF;
+					};
+				};
+			};
+			buildConfigurationList = 8D6BA8B5D8D8DBE7C83AB9A5 /* Build configuration list for PBXProject "YallaSplit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				en,
+				Base,
+			);
+			mainGroup = 3D4975E81ECF476AE0201A44;
+			productRefGroup = 2864E36A26B2FF8368380A08 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0565FB83216F7F48BB0DDFAF /* YallaSplit */,
+				BE660566B65EB1BB66B34792 /* YallaSplitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4DD78F063FE1A612515F6FBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E9882546EF5ED3D154BCB0A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4502F51FF11BA8AFB750F564 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C31EBB266EF38DD3176993A /* Money.swift in Sources */,
+				6DAEDEB1F6DBDDB7D1402F23 /* BillModels.swift in Sources */,
+				2DB7C4DEB7A8612AC32403F9 /* SampleDubaiBills.swift in Sources */,
+				E6BDE4AE80AFB413F87FC5FA /* LargestRemainder.swift in Sources */,
+				557AAC14DD2C08169BB6AE02 /* BillCalculator.swift in Sources */,
+				E3DE8DA599D4175598E85291 /* GeminiModels.swift in Sources */,
+				6CA719F8B515055F672E0006 /* ReceiptNormalizer.swift in Sources */,
+				DC47533F4DE7F26471454C48 /* GeminiReceiptService.swift in Sources */,
+				E873CB609E102610FED489B9 /* BillSessionStore.swift in Sources */,
+				9B70CC7455CD21489D859310 /* SettlementFormatter.swift in Sources */,
+				9D0A4593AD540FA377ACA28C /* YallaSplitApp.swift in Sources */,
+				59FCF9205353F0734F68ED02 /* KeychainHelper.swift in Sources */,
+				6962F17ECE7A61A12ED17975 /* CameraImagePicker.swift in Sources */,
+				689F33EAD62C40C1A6DF4F69 /* AppViewModel.swift in Sources */,
+				AACC6483C09D76036BB69B3D /* MainFlowView.swift in Sources */,
+				4E2C564A64E26B4F7CA615B4 /* DinersSetupView.swift in Sources */,
+				8363DB351730DFDF54D37D4B /* ScanAndVerifyBillView.swift in Sources */,
+				4906D09904D337E197465051 /* AssignItemsView.swift in Sources */,
+				F95482B34F2C8E10953A8873 /* SummarySettlementView.swift in Sources */,
+				224B5F3FF4E3F99CAB632CB2 /* SettingsSheetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3DB2CFB04328F169AD2E83C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBBEF6C9B9501390E510AA0D /* MoneyAndAllocatorTests.swift in Sources */,
+				62F8452D442F954F3135B1B7 /* BillCalculatorTests.swift in Sources */,
+				7EED53ADDD076A05154A9D0B /* GeminiParsingTests.swift in Sources */,
+				A29FFED3E36BF3816D74ED6A /* BillSessionWorkflowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2AE90DBA76C22F536896B860 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0565FB83216F7F48BB0DDFAF /* YallaSplit */;
+			targetProxy = A06F792D55F339F9921E99A2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A64BCB2132D4F8772D9957E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		10C2D3C9EEC62C6D5B3F64E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		801EE6BC53E794F120EC86A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YallaSplitApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dubai.yallasplit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6850B951E85D15B354250753 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YallaSplitApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dubai.yallasplit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D8A3667CBE8974C4ABF05F09 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dubai.yallasplit.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YallaSplit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/YallaSplit";
+			};
+			name = Debug;
+		};
+		8D478A8E2F963F8732AA8632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dubai.yallasplit.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/YallaSplit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/YallaSplit";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8D6BA8B5D8D8DBE7C83AB9A5 /* Build configuration list for PBXProject "YallaSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A64BCB2132D4F8772D9957E2 /* Debug */,
+				10C2D3C9EEC62C6D5B3F64E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8F64DA1EA6E08DF96D2A7914 /* Build configuration list for PBXNativeTarget "YallaSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				801EE6BC53E794F120EC86A7 /* Debug */,
+				6850B951E85D15B354250753 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF499385F6AC4AA484F93A6D /* Build configuration list for PBXNativeTarget "YallaSplitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8A3667CBE8974C4ABF05F09 /* Debug */,
+				8D478A8E2F963F8732AA8632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A7FC7D26B60E54005DB5916F /* Project object */;
+}
