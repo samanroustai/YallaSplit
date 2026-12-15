@@ -54,7 +54,7 @@ public struct GeminiReceiptService: Sendable {
         imageData: Data,
         mimeType: String = "image/jpeg",
         apiKey: String,
-        model: String = GeminiModelOption.flash25.rawValue
+        model: String = GeminiModelOption.flashLite35.rawValue
     ) async throws -> BillReceipt {
         let trimmedKey = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmedKey.isEmpty else {
@@ -65,7 +65,7 @@ public struct GeminiReceiptService: Sendable {
         }
 
         let cleanModel = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-            ? GeminiModelOption.flash25.rawValue
+            ? GeminiModelOption.flashLite35.rawValue
             : model.trimmingCharacters(in: .whitespacesAndNewlines)
 
         guard let endpointURL = URL(string: "\(baseURLString)/\(cleanModel):generateContent") else {
@@ -94,14 +94,14 @@ public struct GeminiReceiptService: Sendable {
     /// Lightweight connectivity & key validity test used in the Settings screen ("Tester la clé Gemini").
     public func verifyAPIKey(
         apiKey: String,
-        model: String = GeminiModelOption.flash25.rawValue
+        model: String = GeminiModelOption.flashLite35.rawValue
     ) async throws -> Bool {
         let trimmedKey = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmedKey.isEmpty else {
             throw GeminiServiceError.missingAPIKey
         }
         let cleanModel = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-            ? GeminiModelOption.flash25.rawValue
+            ? GeminiModelOption.flashLite35.rawValue
             : model.trimmingCharacters(in: .whitespacesAndNewlines)
 
         guard let endpointURL = URL(string: "\(baseURLString)/\(cleanModel):generateContent") else {

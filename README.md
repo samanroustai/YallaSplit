@@ -8,7 +8,7 @@ Application iOS native en **Swift 6 / SwiftUI** conçue pour **Xcode & Xcode Bet
 
 1. **Configuration ultra-rapide de la table (`1` à `30` personnes)**
    - Raccourcis instantanés (`4`, `6`, `8`, `10`, `12` personnes), saisie rapide des prénoms avec passage automatique au champ suivant, favoris d'amis récurrents et sélection de **qui a réglé la carte** au restaurant.
-2. **Scan de la facture par IA Google Gemini (`Gemini 2.5 Flash` / `Gemini 2.5 Pro`)**
+2. **Scan de la facture par IA Google Gemini (`Gemini 3.5 Flash-Lite` / `Gemini 3.8 Flash` / `Gemini 4 Hydrogen`)**
    - Prise de photo en direct via l'appareil photo de l'iPhone ou import depuis la Photothèque (redimensionnement haute lisibilité automatique `2048px`).
    - Extraction structurée (`responseSchema` JSON strict) des plats, quantités, remises et taxes UAE.
    - **3 factures réelles de Dubaï préchargées** (*Il Borro Jumeirah 8 pers.*, *Zuma DIFC Entertainer*, *Marina Lounge TVA incluse*) pour tester immédiatement dans le Simulateur Xcode sans caméra.

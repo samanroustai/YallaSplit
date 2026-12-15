@@ -67,7 +67,7 @@ final class AppViewModel: ObservableObject {
            let opt = GeminiModelOption(rawValue: rawModel) {
             self.selectedModel = opt
         } else {
-            self.selectedModel = .flash25
+            self.selectedModel = .flashLite35
         }
 
         // Restore saved frequent friends (defaults to 8 realistic names)
@@ -180,7 +180,7 @@ final class AppViewModel: ObservableObject {
 
         isAnalyzingReceipt = true
         activeErrorMessage = nil
-        analysisStatusMessage = "Lecture de la facture avec \(selectedModel == .pro25 ? "Gemini 2.5 Pro" : "Gemini 2.5 Flash")…"
+        analysisStatusMessage = "Lecture de la facture avec \(selectedModel.rawValue)…"
 
         do {
             let parsedReceipt = try await geminiService.analyzeReceiptImage(

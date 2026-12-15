@@ -2,18 +2,18 @@ import Foundation
 
 /// Supported Gemini Vision models for receipt extraction.
 public enum GeminiModelOption: String, CaseIterable, Codable, Sendable {
-    case flash25 = "gemini-2.5-flash"
-    case pro25 = "gemini-2.5-pro"
-    case flashLite25 = "gemini-2.5-flash-lite"
+    case flashLite35 = "gemini-3.5-flash-lite"
+    case flash38 = "gemini-3.8-flash"
+    case hydrogen4 = "gemini-4-hydrogen"
 
     public var displayName: String {
         switch self {
-        case .flash25:
-            return "Gemini 2.5 Flash (Recommandé — Rapide & Précis)"
-        case .pro25:
-            return "Gemini 2.5 Pro (Tickets froissés / complexes)"
-        case .flashLite25:
-            return "Gemini 2.5 Flash-Lite (Ultra-rapide)"
+        case .flashLite35:
+            return "Gemini 3.5 Flash-Lite (Recommandé — Rapide & Économique)"
+        case .flash38:
+            return "Gemini 3.8 Flash (Haute précision)"
+        case .hydrogen4:
+            return "Gemini 4 Hydrogen (Tickets complexes / froissés)"
         }
     }
 }
